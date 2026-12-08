@@ -1,9 +1,9 @@
 # F1 / Paddock
 
-Site vitrine en français pour suivre les écuries, marques et performances du championnat de Formule 1 2026.
+Site vitrine en français présentant le classement final des écuries, des marques et des performances du championnat de Formule 1 2025.
 
 ## Utilisation
 
 Ouvrir `index.html` dans un navigateur ou publier le dépôt avec GitHub Pages.
 
-Le classement affiché est une **maquette de démonstration**. Les données se modifient dans le tableau `teams` en bas de `index.html` ; remplacez les valeurs par des résultats vérifiés avant publication.
+Le site affiche les dix écuries engagées en 2025 et leur classement final des constructeurs.
